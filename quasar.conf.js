@@ -76,7 +76,22 @@ module.exports = function (ctx) {
         API: JSON.stringify('https://api.kdj.lk')
       },
 
-      vueRouterMode: 'history', // available values: 'hash', 'history'
+      vueRouterMode: 'hash', // hash mode is required for GitHub Pages project sites
+      publicPath: ctx.dev ? '/' : '/quasar-company-template/',
+
+      // Dart Sass does not support node-sass outputStyle "nested"
+      sassLoaderOptions: {
+        implementation: require('sass'),
+        sassOptions: {
+          outputStyle: 'expanded'
+        }
+      },
+      scssLoaderOptions: {
+        implementation: require('sass'),
+        sassOptions: {
+          outputStyle: 'expanded'
+        }
+      },
 
       // rtl: false, // https://quasar.dev/options/rtl-support
       // showProgress: false,

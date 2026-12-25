@@ -1,8 +1,7 @@
 import Vue from 'vue'
 import Vuex from 'vuex'
 
-
-//Users
+import options from './options'
 
 Vue.use(Vuex)
 
@@ -18,7 +17,7 @@ Vue.use(Vuex)
 export default function ( /* { ssrContext } */ ) {
   const Store = new Vuex.Store({
     modules: {
-    //
+      options
     },
 
     // enable strict mode (adds overhead!)
