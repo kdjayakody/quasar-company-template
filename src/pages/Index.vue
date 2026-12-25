@@ -186,8 +186,6 @@ export default {
     mounted() {
         setTimeout(() => {
             this.showSplash = false
-            this.$refs.videoRef.src = "statics/trans3.webm";
-            this.$refs.videoRef.play();
         }, 1500)
 
     }
